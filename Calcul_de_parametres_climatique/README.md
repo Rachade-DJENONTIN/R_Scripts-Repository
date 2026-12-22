@@ -1,13 +1,5 @@
----
-editor_options: 
-  markdown: 
-    wrap: 72
----
-
-Script pour les calculs des paramètres climatiques à savoir l'indice de
-précipitation standardisé (SPI) et l'indice de Gaussen Script for
-calculating climate parameters, namely the Standardized Precipitation
-Index (SPI) and the Gaussen Index
+Ce script est pour le calculs des paramètres climatiques que sont l'indice de précipitation standardisé (SPI) et l'indice de Gaussen 
+Script for calculating climate parameters, namely the Standardized Precipitation Index (SPI) and the Gaussen Index
 
 Importer les packages nécessaires (Import the necessary packages)
 
@@ -138,6 +130,10 @@ spi_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Gra
 
 spi_1971_2015 <- spi_computation(pluie_data)
 ```
+L'exécution génère un graphique SPI annuel par station (BOHICON, COTONOU AERO, KANDI, NATITINGOU) distinguant les années sèches, normales et humides, ainsi qu'un classeur récapitulatif SPI_file.xlsx.
+
+Execution produces an annual SPI chart per station (BOHICON, COTONOU AERO, KANDI, NATITINGOU) highlighting dry, normal, and wet years, along with a summary workbook SPI_file.xlsx.
+![](Graphics_outputs/SPI_BOHICON_from_1971_to_2015.png)
 
 Script to produce heatmap by using gaussen index (Le script pour
 produire une carte thermique en utilisant l'indice de Gaussen)
@@ -200,3 +196,5 @@ gaussen_computation <- function (pluie, temp) {
 gaussen_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
 gaussen_computed <- gaussen_computation(pluie_data, temp_data)
 ```
+L'exécution produit une carte thermique mensuelle (condition P < 2T) illustrant l'alternance des mois secs (rouge) et humides (bleu) sur la période étudiée pour chaque station.Execution generates a monthly heatmap (P < 2T condition) showing the shift between dry (red) and wet (blue) months over the study period for each station.
+![](Graphics_outputs/Gaussen_index_at_BOHICON_from_1971_to_2015.png)
