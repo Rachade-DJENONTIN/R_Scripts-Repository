@@ -26,6 +26,14 @@ pluie_data <- read_excel(".../R_Scripts-Repository/Calcul_de_parametres_climatiq
 temp_data <- read_excel(".../R_Scripts-Repository/Calcul_de_parametres_climatique/Input/Temperature_data.xlsx")
 ```
 
+Cliquer sur le nom des fichiers dans la fenêtre de environment et elle
+s'ouvriront dans la fenêtre de la console (Click on the file names in
+the Environment window and they will open in the Console window)
+
+![](images/clipboard-3646468521.png)
+
+![](images/clipboard-834952979.png)
+
 Créer un vecteur pour les noms des stations climatiques et des mois
 contenus dans les fichiers Create a vector for the names of the weather
 stations and the months contained in the files
@@ -122,7 +130,8 @@ spi_computation <- function(input) {
 ```
 
 Nous définissons spi_output_path (le chemin de stockage des résultats)
-et nous exécutons la fonction We define spi_output_path (the path for storing results) and run the function
+et nous exécutons la fonction We define spi_output_path (the path for
+storing results) and run the function
 
 ``` r
 spi_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
@@ -130,7 +139,8 @@ spi_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Gra
 spi_1971_2015 <- spi_computation(pluie_data)
 ```
 
-Script to produce heatmap by using gaussen index (Le script pour produire une carte thermique en utilisant l'indice de Gaussen)
+Script to produce heatmap by using gaussen index (Le script pour
+produire une carte thermique en utilisant l'indice de Gaussen)
 
 ``` r
 gaussen_computation <- function (pluie, temp) {
@@ -189,5 +199,4 @@ gaussen_computation <- function (pluie, temp) {
 
 gaussen_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
 gaussen_computed <- gaussen_computation(pluie_data, temp_data)
-```         
-
+```
