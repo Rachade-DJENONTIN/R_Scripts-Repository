@@ -11,8 +11,8 @@ library(ggplot2)
 
 #### Importer les données climatiques (Import climate data) #########
 
-pluie_data <- read_excel("D:/Dossier CIPMA GAGIEE/GitHub/R_Scripts-Repository/Calcul_de_parametres_climatique/Input/Pluie_data.xlsx")
-temp_data <- read_excel("D:/Dossier CIPMA GAGIEE/GitHub/R_Scripts-Repository/Calcul_de_parametres_climatique/Input/Temperature_data.xlsx")
+pluie_data <- read_excel(".../R_Scripts-Repository/Calcul_de_parametres_climatique/Input/Pluie_data.xlsx")
+temp_data <- read_excel(".../R_Scripts-Repository/Calcul_de_parametres_climatique/Input/Temperature_data.xlsx")
 
 ######### Créer un vecteur pour les noms des stations climatiques et des mois contenus dans les fichiers ###########
 ######### Create a vector for the names of the weather stations and the months contained in the files ###########
@@ -95,13 +95,13 @@ spi_computation <- function(input) {
   }
   #### We export th excel file containing the ordonned data and SPI values ####
   #### Nous exportons le fichier Excel contenant les données ordonnées et les valeurs SPI ####
-  write_xlsx (list_spi_excel, paste0("D:/Dossier CIPMA GAGIEE/GitHub/R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/SPI_file.xlsx"))
+  write_xlsx (list_spi_excel, paste0(".../R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/SPI_file.xlsx"))
 
   }
 ##### Nous définissons spi_output_path (le chemin de stockage des résultats) et nous exécutons la fonction #####
 ##### We define spi_output_path (the path for storing results) and run the function #####
 
-spi_output_path <- "D:/Dossier CIPMA GAGIEE/GitHub/R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
+spi_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
 
 spi_1971_2015 <- spi_computation(pluie_data)
 
@@ -162,5 +162,5 @@ gaussen_computation <- function (pluie, temp) {
 ##### Nous définissons gaussen_output_path (le chemin de stockage des résultats) et nous exécutons la fonction #####
 ##### We define gaussen_output_path (the path for storing results) and run the function #####
 
-gaussen_output_path <- "D:/Dossier CIPMA GAGIEE/GitHub/R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
+gaussen_output_path <- ".../R_Scripts-Repository/Calcul_de_parametres_climatique/Graphics_outputs/"
 gaussen_computed <- gaussen_computation(pluie_data, temp_data)
